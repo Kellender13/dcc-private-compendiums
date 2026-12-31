@@ -1,0 +1,276 @@
+{
+  "id": "dcc-private-compendiums",
+  "title": "DCC Private Source & Campaign Compendiums",
+  "description": "Private owner-built DCC compendiums: source-derived content plus original campaign achievements, floor-themed loot boxes, and custom reward items. Includes the supplied achievement badge. Book-derived records remain private.",
+  "version": "1.5.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Chris"
+    }
+  ],
+  "systems": [
+    "dungeon-crawler-carl"
+  ],
+  "packs": [
+    {
+      "name": "core-races",
+      "label": "Core Rulebook - Races",
+      "path": "packs/core-races.db",
+      "type": "Item",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "core-classes",
+      "label": "Core Rulebook - Classes",
+      "path": "packs/core-classes.db",
+      "type": "Item",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "customization-skills",
+      "label": "Crawlers & Customization - Skills",
+      "path": "packs/customization-skills.db",
+      "type": "Item",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "atlas-gear",
+      "label": "Atlas: Tutorial Floors - Gear",
+      "path": "packs/atlas-gear.db",
+      "type": "Item",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "toolkit-rolltables",
+      "label": "GM Campaign Toolkit - RollTables",
+      "path": "packs/toolkit-rolltables.db",
+      "type": "RollTable"
+    },
+    {
+      "name": "core-skills",
+      "label": "Core Rulebook - Skills",
+      "path": "packs/core-skills.db",
+      "type": "Item",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "core-spells",
+      "label": "Core Rulebook - Spells",
+      "path": "packs/core-spells.db",
+      "type": "Item",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "core-gear",
+      "label": "Core Rulebook - Magical Gear",
+      "path": "packs/core-gear.db",
+      "type": "Item",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "core-mobs",
+      "label": "Core Rulebook - Mobs and Bosses",
+      "path": "packs/core-mobs.db",
+      "type": "Actor",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "toolkit-mobs",
+      "label": "GM Campaign Toolkit - Mobs and Bosses",
+      "path": "packs/toolkit-mobs.db",
+      "type": "Actor",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "par-achievements",
+      "label": "Par For The Course - Achievements",
+      "path": "packs/par-achievements.db",
+      "type": "Item",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "core-achievements",
+      "label": "Core Rulebook - Achievements",
+      "path": "packs/core-achievements.db",
+      "type": "Item",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "toolkit-achievements",
+      "label": "GM Campaign Toolkit - Achievements",
+      "path": "packs/toolkit-achievements.db",
+      "type": "Item",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "core-loot-samples",
+      "path": "packs/core-loot-samples.db",
+      "label": "Core Rulebook - Sample Loot Box Gear",
+      "type": "RollTable"
+    },
+    {
+      "label": "Crawlers & Customization - Backgrounds",
+      "name": "customization-backgrounds",
+      "path": "packs/customization-backgrounds.db",
+      "type": "RollTable"
+    },
+    {
+      "path": "packs/atlas-loot-tables.db",
+      "name": "atlas-loot-tables",
+      "type": "RollTable",
+      "label": "Atlas: Tutorial Floors - Loot Tables"
+    },
+    {
+      "name": "par-mobs",
+      "label": "Par For The Course - Mobs and NPCs",
+      "path": "packs/par-mobs.db",
+      "type": "Actor",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "par-gear",
+      "label": "Par For The Course - Gear and Loot Boxes",
+      "path": "packs/par-gear.db",
+      "type": "Item",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "core-rolltables",
+      "label": "Core Rulebook - Roll Tables",
+      "path": "packs/core-rolltables.db",
+      "type": "RollTable"
+    },
+    {
+      "name": "core-supplies",
+      "label": "Core Rulebook - Consumables and Supplies",
+      "path": "packs/core-supplies.db",
+      "type": "Item",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "core-animal-skills",
+      "label": "Core Rulebook - Animal Skills",
+      "path": "packs/core-animal-skills.db",
+      "type": "Item",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "core-mundane-gear",
+      "label": "Core Rulebook - Mundane Gear",
+      "path": "packs/core-mundane-gear.db",
+      "type": "Item",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "core-armor",
+      "label": "Core Rulebook - Armor",
+      "path": "packs/core-armor.db",
+      "type": "Item",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "core-weapons",
+      "label": "Core Rulebook - Weapons",
+      "path": "packs/core-weapons.db",
+      "type": "Item",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "custom-achievements",
+      "label": "Campaign Custom - Achievements",
+      "path": "packs/custom-achievements.db",
+      "type": "Item",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "campaign-achievements",
+      "label": "Campaign Custom — Achievements (Floors 1–5 & Generic)",
+      "path": "packs/campaign-achievements.db",
+      "type": "Item",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "campaign-lootboxes",
+      "label": "Campaign Custom — Loot Boxes (Floors 1–5 & Generic)",
+      "path": "packs/campaign-lootboxes.db",
+      "type": "Item",
+      "system": "dungeon-crawler-carl"
+    },
+    {
+      "name": "campaign-items",
+      "label": "Campaign Custom — Reward Items",
+      "path": "packs/campaign-items.db",
+      "type": "Item",
+      "system": "dungeon-crawler-carl"
+    }
+  ],
+  "url": "https://github.com/Kellender13/dcc-private-compendiums",
+  "manifest": "https://raw.githubusercontent.com/Kellender13/dcc-private-compendiums/main/module.json",
+  "download": "https://github.com/Kellender13/dcc-private-compendiums/raw/main/DCC-Private-Compendiums-v1.5.0.zip",
+  "packFolders": [
+    {
+      "name": "01 — Core Rulebook",
+      "sorting": "a",
+      "color": "#6C5B32",
+      "packs": [
+        "core-races",
+        "core-classes",
+        "core-skills",
+        "core-spells",
+        "core-gear",
+        "core-supplies",
+        "core-achievements",
+        "core-mobs",
+        "core-loot-samples",
+        "core-rolltables",
+        "core-animal-skills",
+        "core-mundane-gear",
+        "core-armor",
+        "core-weapons"
+      ],
+      "folders": []
+    },
+    {
+      "name": "02 — Tutorial Floors & GM Toolkit",
+      "sorting": "a",
+      "color": "#3F6C75",
+      "packs": [
+        "atlas-gear",
+        "atlas-loot-tables",
+        "toolkit-mobs",
+        "toolkit-achievements",
+        "toolkit-rolltables"
+      ],
+      "folders": []
+    },
+    {
+      "name": "03 — Additional Books & Customization",
+      "sorting": "a",
+      "color": "#584B73",
+      "packs": [
+        "customization-skills",
+        "customization-backgrounds",
+        "par-mobs",
+        "par-gear",
+        "par-achievements"
+      ],
+      "folders": []
+    },
+    {
+      "name": "04 — Campaign Custom",
+      "sorting": "a",
+      "color": "#7D3C36",
+      "packs": [
+        "custom-achievements",
+        "campaign-achievements",
+        "campaign-lootboxes",
+        "campaign-items"
+      ],
+      "folders": []
+    }
+  ]
+}
