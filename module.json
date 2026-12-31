@@ -2,7 +2,7 @@
   "id": "dcc-private-compendiums",
   "title": "DCC Source & Campaign Compendiums",
   "description": "PDF-derived DCC compendiums with official-system lootbox, item, achievement, crawler creation workflows, and a GM Toolbox.",
-  "version": "1.6.1",
+  "version": "1.6.3",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -223,7 +223,7 @@
   ],
   "url": "https://github.com/Kellender13/dcc-private-compendiums",
   "manifest": "https://raw.githubusercontent.com/Kellender13/dcc-private-compendiums/main/module.json",
-  "download": "https://github.com/Kellender13/dcc-private-compendiums/releases/download/v1.6.1/DCC-Private-Compendiums-v1.6.1.zip",
+  "download": "https://github.com/Kellender13/dcc-private-compendiums/releases/download/v1.6.3/DCC-Private-Compendiums-v1.6.3.zip",
   "packFolders": [
     {
       "name": "01 \u2014 Core Rulebook",
