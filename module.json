@@ -1,8 +1,8 @@
 {
   "id": "dcc-private-compendiums",
-  "title": "DCC Private Source & Campaign Compendiums",
-  "description": "Private owner-built DCC compendiums: source-derived content plus original campaign achievements, floor-themed loot boxes, and custom reward items. Includes the supplied achievement badge. Book-derived records remain private.",
-  "version": "1.5.0",
+  "title": "DCC Source & Campaign Compendiums",
+  "description": "Owner-built DCC compendiums for the official Dungeon Crawler Carl RPG, including source-derived content and original campaign achievements, loot boxes, and reward items. Includes the supplied achievement badge.",
+  "version": "1.5.1",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -210,7 +210,7 @@
   ],
   "url": "https://github.com/Kellender13/dcc-private-compendiums",
   "manifest": "https://raw.githubusercontent.com/Kellender13/dcc-private-compendiums/main/module.json",
-  "download": "https://github.com/Kellender13/dcc-private-compendiums/raw/main/DCC-Private-Compendiums-v1.5.0.zip",
+  "download": "https://github.com/Kellender13/dcc-private-compendiums/raw/main/DCC-Private-Compendiums-v1.5.1.zip",
   "packFolders": [
     {
       "name": "01 — Core Rulebook",
