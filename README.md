@@ -1,10 +1,10 @@
 # DCC Source & Campaign Compendiums
 
-**Preview v1.5.1** for the official `dungeon-crawler-carl` Foundry system. This module contains native Actors, Items, and RollTables transcribed from the source books supplied by the owner. It contains no PDFs or book-reference Journal packs.
+**Preview v1.5.2** for the official `dungeon-crawler-carl` Foundry system. This module contains native Actors, Items, and RollTables transcribed from the source books supplied by the owner. It contains no PDFs or book-reference Journal packs.
 
 ## Pack inventory
 
-- **Core Rulebook:** Races (30), Classes (51), Skills (67), Spells (54), named magical Gear (37), consumables and supplies (10), Achievements (91), Mobs and Bosses (147), sample loot boxes (5), and source roll-or-choose tables (61).
+- **Core Rulebook:** Races (30), Classes (51 source-defined entries + 1 custom build example), Skills (67), Spells (54), named magical Gear (37), consumables and supplies (10), Achievements (91), Mobs and Bosses (147), sample loot boxes (5), and source roll-or-choose tables (61).
 - **Core Animal Skills:** Animal Handling, Back Claw, Bite, and Slice Attack (4). Animal Handling was moved out of Core Skills and the Shepherd grant now points to this pack.
 - **Core Weapons:** 36 Items in one dedicated compendium: 18 official Weapon Items plus 18 matching Attack Skill Items. Weapon Items carry the official schema's skill name, attack stat, damage die/stat/bonus/type, and range. Matching Skills carry the source Rank 5/10/15 damage/effect upgrades.
 - **Core Armor:** 4 source-defined starting-loot quality entries (Bronze, Silver, Gold, Platinum). Armor form and slot remain customizable as described by the source.
@@ -15,7 +15,7 @@
 - **Core Mundane Gear:** 5 Items: Rope, Torch, Bicycle, Canoe and Paddle, and Hang Glider.
 - **Par For The Course:** Mobs/NPCs (3), Gear and Loot Boxes (6), and Achievements (8).
 
-**Total:** 28 registered packs and 1,026 records: 229 Actors, 700 Items, and 97 RollTables. There are 238 Achievement Items total: 134 book-derived entries and 104 campaign-custom entries. The new Campaign Custom Loot Boxes pack has 67 records, and Campaign Custom Reward Items has 36 records. Intentional duplicate tables are kept in their existing canonical pack when the source outcomes and ranges match.
+**Total:** 28 registered packs and 1,027 records: 229 Actors, 701 Items, and 97 RollTables. There are 238 Achievement Items total: 134 book-derived entries and 104 campaign-custom entries. The new Campaign Custom Loot Boxes pack has 67 records, and Campaign Custom Reward Items has 36 records. Intentional duplicate tables are kept in their existing canonical pack when the source outcomes and ranges match.
 
 ## v1.4.5 work
 
@@ -37,8 +37,13 @@ Open acceptance work includes entry-by-entry reconciliation across all six books
 
 ## Install
 
-Copy this folder to `Data/modules/dcc-private-compendiums` in a world using the official `dungeon-crawler-carl` system, then enable the module. Keep this source-derived preview private; do not publish the book-derived compendium data publicly without permission.
+Copy this folder to `Data/modules/dcc-private-compendiums` in a world using the official `dungeon-crawler-carl` system, then enable the module. The source-derived pack is published in the user-authorized public GitHub repository.
 
+
+## v1.5.2 class reconciliation
+- Split Gladiator into its own class Item and removed its stats/text from Boring Ol’ Barbarian.
+- Added PDF viewer and printed-page provenance for class entries. Marked Dungeon Dad as a custom-build example from Core p. 162.
+- Corrected totals to 28 packs and 1,027 records.
 
 ## v1.5.0 campaign compendiums
 
@@ -51,10 +56,10 @@ Copy this folder to `Data/modules/dcc-private-compendiums` in a world using the 
 
 ## v1.5.1 publication metadata
 
-- Updated the manifest and package description to match the user-approved public GitHub repository. No compendium records changed from v1.5.0.
+- Updated the manifest and package description to match the user-approved public GitHub repository. 
 - GitHub manifest: https://raw.githubusercontent.com/Kellender13/dcc-private-compendiums/main/module.json
-- GitHub download: https://github.com/Kellender13/dcc-private-compendiums/raw/main/DCC-Private-Compendiums-v1.5.1.zip
+- GitHub download: https://github.com/Kellender13/dcc-private-compendiums/raw/main/DCC-Private-Compendiums-v1.5.2.zip
 
 ## Phase 1 scope note
 
-This version adds the requested campaign compendiums to the Phase 1 module preview. The full Phase 1 acceptance gate remains open until the packs are imported in Foundry 14 with the official DCC system and live item, folder, drag/drop, roll, and update behavior are checked.
+v1.5.2 reconciles the Core class list: the book front matter says 49 ready-to-play classes, while the detailed class section contains 51 Class Type entries. The module now has all 51 defined entries, including a separate Gladiator record that had been merged into Boring Ol’ Barbarian, plus the Dungeon Dad custom-build example. Class viewer-page and printed-page references are recorded. Live class-choice automation remains a separate QA gate.
