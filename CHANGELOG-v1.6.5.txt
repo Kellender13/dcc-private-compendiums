@@ -1,0 +1,8 @@
+DCC Private Compendiums v1.6.5
+
+- Added Carl-RPG achievement import export for 237 achievements, with category and loot-box fields.
+- Reconciled Core Rulebook mob/boss stat blocks and attacks from source text.
+- Restored Toolkit mob descriptors and attacks, added Gnawtria, and corrected mob portraits.
+- Reconciled Par For The Course stats and attacks, including Derrick Qu's unarmed special attack.
+- Added mob audit report and source CSVs.
+
