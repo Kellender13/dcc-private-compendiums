@@ -2,7 +2,7 @@
   "id": "dcc-private-compendiums",
   "title": "DCC Source & Campaign Compendiums",
   "description": "PDF-derived DCC compendiums with official-system lootbox, item, achievement, crawler creation workflows, and a GM Toolbox.",
-  "version": "1.6.3",
+  "version": "1.6.4",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -188,28 +188,28 @@
     },
     {
       "name": "campaign-achievements",
-      "label": "Campaign Custom \u2014 Achievements (Floors 1\u20135 & Generic)",
+      "label": "Campaign Custom — Achievements (Floors 1–5 & Generic)",
       "path": "packs/campaign-achievements.db",
       "type": "Item",
       "system": "dungeon-crawler-carl"
     },
     {
       "name": "campaign-lootboxes",
-      "label": "Campaign Custom \u2014 Loot Boxes (Floors 1\u20135 & Generic)",
+      "label": "Campaign Custom — Loot Boxes (Floors 1–5 & Generic)",
       "path": "packs/campaign-lootboxes.db",
       "type": "Item",
       "system": "dungeon-crawler-carl"
     },
     {
       "name": "campaign-items",
-      "label": "Campaign Custom \u2014 Reward Items",
+      "label": "Campaign Custom — Reward Items",
       "path": "packs/campaign-items.db",
       "type": "Item",
       "system": "dungeon-crawler-carl"
     },
     {
       "name": "homebrew-magical-gear",
-      "label": "Homebrew Magical Gear \u2014 Patches, Armor, Weapons, Potions & Scrolls",
+      "label": "Homebrew Magical Gear — Patches, Armor, Weapons, Potions & Scrolls",
       "path": "packs/homebrew-magical-gear.db",
       "type": "Item",
       "system": "dungeon-crawler-carl"
@@ -223,10 +223,10 @@
   ],
   "url": "https://github.com/Kellender13/dcc-private-compendiums",
   "manifest": "https://raw.githubusercontent.com/Kellender13/dcc-private-compendiums/main/module.json",
-  "download": "https://github.com/Kellender13/dcc-private-compendiums/releases/download/v1.6.3/DCC-Private-Compendiums-v1.6.3.zip",
+  "download": "https://github.com/Kellender13/dcc-private-compendiums/releases/download/v1.6.4/DCC-Private-Compendiums-v1.6.4.zip",
   "packFolders": [
     {
-      "name": "01 \u2014 Core Rulebook",
+      "name": "01 — Core Rulebook",
       "sorting": "a",
       "color": "#6C5B32",
       "packs": [
@@ -248,7 +248,7 @@
       "folders": []
     },
     {
-      "name": "02 \u2014 Tutorial Floors & GM Toolkit",
+      "name": "02 — Tutorial Floors & GM Toolkit",
       "sorting": "a",
       "color": "#3F6C75",
       "packs": [
@@ -261,7 +261,7 @@
       "folders": []
     },
     {
-      "name": "03 \u2014 Additional Books & Customization",
+      "name": "03 — Additional Books & Customization",
       "sorting": "a",
       "color": "#584B73",
       "packs": [
@@ -274,7 +274,7 @@
       "folders": []
     },
     {
-      "name": "04 \u2014 Campaign Custom",
+      "name": "04 — Campaign Custom",
       "sorting": "a",
       "color": "#7D3C36",
       "packs": [
@@ -286,7 +286,7 @@
       "folders": []
     },
     {
-      "name": "05 \u2014 Homebrew Magical Gear",
+      "name": "05 — Homebrew Magical Gear",
       "sorting": "a",
       "color": "#7D6A9B",
       "packs": [
@@ -302,4 +302,3 @@
     "styles/tools.css"
   ]
 }
-
